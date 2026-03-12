@@ -6,12 +6,12 @@ int main()
     int fixed;
     int i;
 
-    printf("ÀÔ·Â°ª: ");
+    printf("ìž…ë ¥ê°’: ");
     scanf_s("%lf", &input);
 
-    fixed = (int)(input * 256);   // Q8.8 º¯È¯ (2^8 = 256)
+    fixed = (int)(input * 256);   // Q8.8 ë³€í™˜ (2^8 = 256)
 
-    for (i = 15; i >= 0; i--) { // 16ºñÆ® Ãâ·Â
+    for (i = 15; i >= 0; i--) { // 16ë¹„íŠ¸ ì¶œë ¥
         printf("%d", (fixed >> i) & 1);
         if (i == 8) printf(".");
     }
